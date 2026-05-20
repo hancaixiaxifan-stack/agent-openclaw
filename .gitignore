@@ -1,0 +1,34 @@
+# Secrets
+.env
+
+# Virtual environments
+.venv/
+
+# Session data (runtime)
+.agent_sessions/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Temp / scratch files
+search_result_raw.txt
+generate_openclaw_ppt.py
+openclaw_setup.pptx
+
+# Unrelated content
+奶茶店计划/
+agent/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

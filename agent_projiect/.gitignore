@@ -1,0 +1,28 @@
+# Environment secrets
+.env
+
+# Session data (user-specific runtime data)
+.agent_sessions/
+
+# Long-term memory (user-specific runtime data)
+.agent_memory/
+
+# Vector database index (runtime data)
+.agent_chroma/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
